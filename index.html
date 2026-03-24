@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Samuel Sisay | Ethereal Archive</title>
+    <meta
+      name="description"
+      content="Samuel Sisay portfolio experience blending computer engineering, spatial systems, AI, and editorial web design."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=JetBrains+Mono:wght@400;500;700;800&family=Manrope:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      type="module"
+      src="https://unpkg.com/@google/model-viewer@4.0.0/dist/model-viewer.min.js"
+    ></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="archive-canvas" aria-hidden="true"></canvas>
+    <div class="ambient-noise" aria-hidden="true"></div>
+    <div class="page-shell">
+      <header class="site-header" data-header>
+        <div class="nav-shell">
+          <a class="brand-mark" href="#home">Samuel Sisay</a>
+          <nav class="primary-nav" id="primary-nav" data-nav>
+            <a href="#home" data-section-link>Home</a>
+            <a href="#skills" data-section-link>Skills</a>
+            <a href="#gallery" data-section-link>3D Gallery</a>
+            <a href="#journey" data-section-link>Journey</a>
+            <a href="#connect" data-section-link>Connect</a>
+          </nav>
+          <div class="nav-actions">
+            <button
+              class="theme-toggle"
+              type="button"
+              aria-pressed="false"
+              aria-label="Activate night mode"
+              data-theme-toggle
+            >
+              <span class="theme-toggle-track" aria-hidden="true">
+                <span class="theme-toggle-knob"></span>
+              </span>
+              <span class="theme-toggle-label" data-theme-toggle-label>Night Mode</span>
+            </button>
+            <button
+              class="menu-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="primary-nav"
+              data-menu-toggle
+            >
+              Menu
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero section-shell" id="home">
+          <div class="hero-copy reveal is-visible">
+            <span class="eyebrow status-pill">
+              <span class="signal-dot"></span>
+              System online: v4.0.2
+            </span>
+            <h1 class="hero-title shimmer-text">Samuel Sisay</h1>
+            <div class="role-rotator" aria-live="polite">
+              <span class="role-line is-active" data-role>Computer Engineer</span>
+              <span class="role-line" data-role>AR / ML Specialist</span>
+              <span class="role-line role-line-long" data-role>Full Stack Web Designer</span>
+              <span class="role-line" data-role>Spatial Systems Builder</span>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal is-visible" data-tilt-card>
+            <div class="hero-orbit orbit-large"></div>
+            <div class="hero-orbit orbit-medium"></div>
+            <div class="hero-orbit orbit-small"></div>
+            <div class="hud-block hud-left">
+              <span>COORD_X: 42.0039</span>
+              <span>COORD_Y: 19.9921</span>
+              <span>LATENCY: 14MS</span>
+            </div>
+            <div class="hud-block hud-right">
+              <span>PROCESSING_H_3D</span>
+              <span>V_RENDER: ACTIVE</span>
+              <span>STATUS: OPTIMAL</span>
+            </div>
+            <div class="sculpture-frame">
+              <div class="frame-back"></div>
+              <div class="frame-mid"></div>
+              <div class="frame-front">
+                <img
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUqcoIDdA6n1cUNOnSRflahp1oyPQl1s3Ht6_vPvx-8us5osBiwsdC3WB4RfjxBwqS3dDk6UZwUfIxJQMy8fMUw3caGrrdM2Cm0emzrR2Sm96wuQrETgSQTWUOuWK6xAdJdCeMn_3ZA3hVHn-N2p1asi1BbKlP9go4hsPPnsLZJuW9YWUQElUo8eRuKuNuZCr5S0o9Ebv4UWU3e5Vf6pSypNYzot9ZBSaaz5xCnm6VuCrS3eyJLq-1ipgvYmbmPjxGstBEziSsUm03"
+                  alt="Abstract golden 3D form"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-shell section-spacing" aria-labelledby="disciplines-title">
+          <div class="section-heading section-heading-compact reveal">
+            <div>
+              <h2 id="disciplines-title">
+                Core <span class="accent-script">disciplines</span>
+              </h2>
+            </div>
+          </div>
+
+          <div class="discipline-grid">
+            <article class="discipline-card reveal">
+              <h3>AR &amp; Unity</h3>
+              <p>
+                Architecting spatial experiences and interactive simulations with
+                real-time precision.
+              </p>
+              <div class="chip-row">
+                <span>C#</span>
+                <span>OpenGL</span>
+              </div>
+            </article>
+
+            <article class="discipline-card reveal">
+              <h3>3D Design</h3>
+              <p>
+                Crafting high-fidelity models and parametric geometries for
+                immersive digital environments.
+              </p>
+              <div class="chip-row">
+                <span>Blender</span>
+                <span>CAD</span>
+              </div>
+            </article>
+
+            <article class="discipline-card reveal">
+              <h3>Embedded Systems</h3>
+              <p>
+                Low-level firmware optimization and circuit design for robust
+                hardware interaction.
+              </p>
+              <div class="chip-row">
+                <span>ARM</span>
+                <span>RTOS</span>
+              </div>
+            </article>
+
+            <article class="discipline-card discipline-card-wide reveal">
+              <div class="discipline-card-split">
+                <div>
+                  <h3>Machine Learning &amp; CV</h3>
+                  <p>
+                    Building intelligent vision systems and predictive neural
+                    networks for complex pattern recognition.
+                  </p>
+                  <div class="chip-row">
+                    <span>PyTorch</span>
+                    <span>OpenCV</span>
+                  </div>
+                </div>
+                <div class="discipline-visual"></div>
+              </div>
+            </article>
+
+            <article class="discipline-card reveal">
+              <h3>Full Stack Web</h3>
+              <p>
+                Developing scalable web architectures with a focus on editorial
+                performance and design.
+              </p>
+              <div class="chip-row">
+                <span>React</span>
+                <span>Node</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-shell section-spacing" id="skills" aria-labelledby="skills-title">
+          <div class="section-heading section-heading-compact reveal">
+            <div>
+              <h2 id="skills-title">
+                Signal <span class="accent-script">strength</span>
+              </h2>
+            </div>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card reveal">
+              <h3>Computer Vision &amp; AI</h3>
+              <div class="metric-stack">
+                <div class="metric-row">
+                  <div>
+                    <span>Computer Vision</span>
+                  </div>
+                  <strong class="metric-value" data-target="86">0%</strong>
+                </div>
+                <div class="progress-line"><span data-progress="86"></span></div>
+                <div class="metric-row">
+                  <div>
+                    <span>Machine Learning</span>
+                  </div>
+                  <strong class="metric-value" data-target="82">0%</strong>
+                </div>
+                <div class="progress-line"><span data-progress="82"></span></div>
+                <div class="metric-row">
+                  <div>
+                    <span>Deep Learning</span>
+                  </div>
+                  <strong class="metric-value" data-target="78">0%</strong>
+                </div>
+                <div class="progress-line"><span data-progress="78"></span></div>
+              </div>
+              <div class="chip-row">
+                <span>PyTorch</span>
+                <span>OpenCV</span>
+              </div>
+            </article>
+
+            <article class="skill-card skill-card-glow reveal">
+              <h3>3D &amp; Real-Time</h3>
+              <ul class="score-list">
+                <li>
+                  <strong class="metric-value" data-target="90">0</strong>
+                  <span>Blender</span>
+                </li>
+                <li>
+                  <strong class="metric-value" data-target="84">0</strong>
+                  <span>Unity</span>
+                </li>
+              </ul>
+              <div class="skill-wireframe" aria-hidden="true"></div>
+            </article>
+
+            <article class="skill-card reveal">
+              <h3>Interfaces</h3>
+              <div class="interface-metrics">
+                <div>
+                  <span>React Ecosystem</span>
+                  <strong class="metric-value" data-target="87">0%</strong>
+                </div>
+                <div class="progress-line compact"><span data-progress="87"></span></div>
+                <div>
+                  <span>UI Systems</span>
+                  <strong class="metric-value" data-target="85">0%</strong>
+                </div>
+                <div class="progress-line compact"><span data-progress="85"></span></div>
+                <div>
+                  <span>Motion Design</span>
+                  <strong class="metric-value" data-target="81">0%</strong>
+                </div>
+                <div class="progress-line compact"><span data-progress="81"></span></div>
+              </div>
+            </article>
+
+            <article class="skill-card skill-card-dark reveal">
+              <h3>Workflow Engineering</h3>
+              <div class="workflow-grid">
+                <div>
+                  <span>Language</span>
+                  <div>
+                    <strong>Python</strong>
+                    <b class="metric-value" data-target="80">0%</b>
+                  </div>
+                </div>
+                <div>
+                  <span>Versioning</span>
+                  <div>
+                    <strong>Git / GitHub</strong>
+                    <b class="metric-value" data-target="76">0%</b>
+                  </div>
+                </div>
+                <div>
+                  <span>Process</span>
+                  <div>
+                    <strong>Prototyping</strong>
+                    <b class="metric-value" data-target="88">0%</b>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-shell section-spacing" id="gallery" aria-labelledby="gallery-title">
+          <div class="section-heading section-heading-compact reveal">
+            <div>
+              <h2 id="gallery-title">
+                3D <span class="accent-script">gallery</span>
+              </h2>
+            </div>
+          </div>
+
+          <div class="gallery-stage reveal">
+            <article class="gallery-showcase">
+              <div class="gallery-showcase-aura"></div>
+              <div class="gallery-showcase-layout">
+                <div class="gallery-media">
+                  <div class="gallery-viewer-stack">
+                    <section class="gallery-panel is-active" data-gallery-panel="0" aria-hidden="false">
+                      <div class="gallery-viewer-shell">
+                        <model-viewer
+                          class="gallery-viewer"
+                          data-gallery-viewer="0"
+                          alt="Interactive 3D model viewer"
+                          camera-controls
+                          disable-pan
+                          interaction-prompt="none"
+                          shadow-intensity="1"
+                          shadow-softness="0.7"
+                          exposure="1.05"
+                          environment-image="neutral"
+                          auto-rotate
+                          rotation-per-second="18deg"
+                          touch-action="pan-y"
+                        ></model-viewer>
+                        <div class="gallery-empty" data-gallery-empty="0"></div>
+                      </div>
+                    </section>
+
+                    <section class="gallery-panel" data-gallery-panel="1" aria-hidden="true">
+                      <div class="gallery-viewer-shell gallery-viewer-shell-plant">
+                        <model-viewer
+                          class="gallery-viewer"
+                          data-gallery-viewer="1"
+                          alt="Interactive 3D model viewer"
+                          camera-controls
+                          disable-pan
+                          interaction-prompt="none"
+                          shadow-intensity="1"
+                          shadow-softness="0.7"
+                          exposure="1.05"
+                          environment-image="neutral"
+                          auto-rotate
+                          rotation-per-second="18deg"
+                          touch-action="pan-y"
+                        ></model-viewer>
+                        <div class="gallery-empty" data-gallery-empty="1"></div>
+                      </div>
+                    </section>
+
+                    <section class="gallery-panel" data-gallery-panel="2" aria-hidden="true">
+                      <div class="gallery-viewer-shell gallery-viewer-shell-teeth">
+                        <model-viewer
+                          class="gallery-viewer"
+                          data-gallery-viewer="2"
+                          alt="Interactive 3D model viewer"
+                          camera-controls
+                          disable-pan
+                          interaction-prompt="none"
+                          shadow-intensity="1"
+                          shadow-softness="0.7"
+                          exposure="1.05"
+                          environment-image="neutral"
+                          auto-rotate
+                          rotation-per-second="18deg"
+                          touch-action="pan-y"
+                        ></model-viewer>
+                        <div class="gallery-empty" data-gallery-empty="2"></div>
+                      </div>
+                    </section>
+                  </div>
+
+                  <div class="gallery-showcase-info">
+                    <h3 class="gallery-showcase-title" data-gallery-title>Heart</h3>
+                  </div>
+                </div>
+
+                <div class="gallery-selector" aria-label="3D model selector">
+                  <button class="gallery-option is-active" type="button" data-gallery-trigger="0" aria-pressed="true">
+                    <span class="gallery-option-label" data-gallery-option-label="0">Model 01</span>
+                    <span class="gallery-option-name" data-gallery-option-name="0">Heart</span>
+                  </button>
+                  <button class="gallery-option" type="button" data-gallery-trigger="1" aria-pressed="false">
+                    <span class="gallery-option-label" data-gallery-option-label="1">Model 02</span>
+                    <span class="gallery-option-name" data-gallery-option-name="1">Plant Cell</span>
+                  </button>
+                  <button class="gallery-option" type="button" data-gallery-trigger="2" aria-pressed="false">
+                    <span class="gallery-option-label" data-gallery-option-label="2">Model 03</span>
+                    <span class="gallery-option-name" data-gallery-option-name="2">Teeth</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-shell section-spacing" id="journey" aria-labelledby="journey-title">
+          <div class="section-heading reveal">
+            <div>
+              <h2 id="journey-title">
+                The <span class="accent-script">journey</span>
+              </h2>
+            </div>
+          </div>
+
+          <div class="timeline">
+            <article class="milestone reveal">
+              <div class="timeline-card">
+                <h3>B.Sc. Electrical and Computer Engineering</h3>
+                <p class="timeline-place">Addis Ababa Science &amp; Technology University</p>
+                <p>
+                  Foundational architecture for a career in engineering. Focused on
+                  systems design, hardware-software integration, and algorithmic
+                  efficiency. Graduated with distinction.
+                </p>
+                <div class="chip-row">
+                  <span>Embedded Systems</span>
+                  <span>VLSI Design</span>
+                </div>
+              </div>
+              <div class="timeline-node">
+                <span></span>
+              </div>
+              <div class="timeline-date">2021 - 2025</div>
+            </article>
+
+            <article class="milestone milestone-reversed reveal">
+              <div class="timeline-card">
+                <h3>AI &amp; Robotics Intern</h3>
+                <p class="timeline-place">Ethiopian Artificial Intelligence Institute</p>
+                <p>
+                  Worked in the robotics division on high-impact projects including
+                  humanoid robots, predictive maintenance systems, RFID management,
+                  and bionic hand development.
+                </p>
+                <div class="chip-row">
+                  <span>System Ops</span>
+                  <span>Network Security</span>
+                </div>
+              </div>
+              <div class="timeline-node">
+                <span></span>
+              </div>
+              <div class="timeline-date">2024 - 2025</div>
+            </article>
+
+            <article class="milestone reveal">
+              <div class="timeline-card">
+                <h3>Computer Vision Expert</h3>
+                <p class="timeline-place">Ethiopian Artificial Intelligence Institute</p>
+                <p>
+                  Working on augmented reality systems and optimized 3D models for
+                  immersive experiences, bridging computer vision and spatial
+                  computing.
+                </p>
+                <div class="chip-row">
+                  <span>Unity / ARCore</span>
+                  <span>TensorFlow / PyTorch</span>
+                </div>
+              </div>
+              <div class="timeline-node">
+                <span></span>
+              </div>
+              <div class="timeline-date">2025 - Present</div>
+            </article>
+
+            <article class="milestone milestone-reversed reveal milestone-current">
+              <div class="timeline-card">
+                <h3>Full Stack Web Designer</h3>
+                <p class="timeline-place">Present Era</p>
+                <p>
+                  Merging engineering logic with high-end aesthetic design to create
+                  digital experiences that are technically robust and visually
+                  transcendent.
+                </p>
+                <div class="chip-row">
+                  <span>Next.js / Tailwind</span>
+                  <span>Scalable Backends</span>
+                </div>
+              </div>
+              <div class="timeline-node timeline-node-rocket">
+                <span></span>
+              </div>
+              <div class="timeline-date">2025 - Present</div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-shell section-spacing" id="connect" aria-labelledby="connect-title">
+          <div class="connect-shell reveal">
+            <div class="connect-overview">
+              <span class="connect-status">Open For Projects</span>
+              <h2 id="connect-title">
+                Let's <span class="accent-script">connect</span>
+              </h2>
+              <p>
+                For immersive products, full-stack platforms, 3D interaction work,
+                and engineering-led collaborations across both interface and backend
+                systems.
+              </p>
+
+              <div class="connect-meta">
+                <div class="connect-meta-card">
+                  <span>Response</span>
+                  <strong>24-48 Hours</strong>
+                  <small>Fastest via email</small>
+                </div>
+                <div class="connect-meta-card">
+                  <span>Base</span>
+                  <strong>Addis Ababa</strong>
+                  <small>GMT +3:00</small>
+                </div>
+              </div>
+
+              <div class="connect-link-row">
+                <a class="cta-button" href="mailto:samuel.gemechu12@gmail.com">Email Directly</a>
+                <a
+                  class="connect-link"
+                  href="https://www.linkedin.com/in/samuel-sisay-693127202/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  LinkedIn
+                </a>
+              </div>
+            </div>
+
+            <div class="connect-board">
+              <div class="connect-channel-grid">
+                <a class="connect-channel-card" href="mailto:samuel.gemechu12@gmail.com">
+                  <span>Email</span>
+                  <strong>samuel.gemechu12@gmail.com</strong>
+                  <small>Best for project inquiries</small>
+                </a>
+                <a class="connect-channel-card" href="tel:+251972001462">
+                  <span>Phone</span>
+                  <strong>+251972001462</strong>
+                  <small>Available by arrangement</small>
+                </a>
+                <div class="connect-channel-card">
+                  <span>Location</span>
+                  <strong>Addis Ababa, Ethiopia</strong>
+                  <small>Remote-friendly collaboration</small>
+                </div>
+                <div class="connect-channel-card connect-channel-card-muted">
+                  <span>GitHub</span>
+                  <strong>Private For Now</strong>
+                  <small>Shared on request</small>
+                </div>
+              </div>
+
+              <div class="connect-form-shell">
+                <div class="connect-form-head">
+                  <div>
+                    <span class="connect-form-kicker">Project Brief</span>
+                    <h3>Start the conversation</h3>
+                  </div>
+                  <p>Send the idea, timeline, or role you need help with.</p>
+                </div>
+
+                <form class="contact-form" data-contact-form>
+                  <div class="field-row">
+                    <label>
+                      <span>Name</span>
+                      <input type="text" name="name" placeholder="Your name" />
+                    </label>
+                    <label>
+                      <span>Email</span>
+                      <input type="email" name="email" placeholder="email@domain.com" />
+                    </label>
+                  </div>
+                  <label>
+                    <span>Project Type</span>
+                    <select name="topic">
+                      <option>Project Inquiry</option>
+                      <option>Collaboration Proposal</option>
+                      <option>Architectural Consultation</option>
+                      <option>General Ping</option>
+                    </select>
+                  </label>
+                  <label>
+                    <span>Message</span>
+                    <textarea
+                      name="message"
+                      rows="5"
+                      placeholder="Tell me what you are building and where you need help."
+                    ></textarea>
+                  </label>
+                  <div class="form-actions">
+                    <button class="cta-button" type="submit">Send Inquiry</button>
+                    <p>I usually reply within 24-48 hours.</p>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div>
+          <strong>Samuel Sisay</strong>
+          <p>2026 Samuel Sisay. Engineered with precision.</p>
+        </div>
+        <nav>
+          <a href="https://www.linkedin.com/in/samuel-sisay-693127202/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="#" aria-disabled="true">GitHub</a>
+        </nav>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
